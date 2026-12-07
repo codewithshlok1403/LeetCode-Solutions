@@ -219,7 +219,7 @@ I'm always open to learning better approaches! 🙌
 
 🌐 Exploring Web Development
 
-🤖 Interested in Artificial Intelligence & Machine Learning
+🤖 Interested in Artificial Intelligence & Machine Learning.
 
 💡 Passionate about learning new technologies and improving problem-solving skills.
 
