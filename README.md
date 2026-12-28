@@ -48,9 +48,9 @@ I'm using this repository to improve my problem-solving skills, strengthen my al
 | Difficulty | Problems Solved |
 |:---:|:---:|
 | 🟢 Easy | **93* |
-| 🟡 Medium | **43** |
+| 🟡 Medium | **44** |
 | 🔴 Hard | **4** |
-| **🔥 Total** | **140** |
+| **🔥 Total** | **141** |
 
 ### 🎯 Target: 400+ Problems
 
